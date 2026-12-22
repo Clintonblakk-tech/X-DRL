@@ -3,7 +3,9 @@ message: "If you use X-DRL, please cite the software release and its associated 
 title: "X-DRL: A Python Framework for Deep Reinforcement Learning-Based Sensor Placement in Water Distribution Networks"
 type: software
 version: "1.0.1"
+doi: "10.5281/zenodo.23834809"
 repository-code: "https://github.com/Clintonblakk-tech/X-DRL"
+commit: "f09c0435535c09a21644d1dc5504bc5a897eb214"
 authors:
   - family-names: Blakk
     given-names: Clinton Jengoa
@@ -15,4 +17,10 @@ authors:
     given-names: Esther Titilayo
     orcid: "https://orcid.org/0000-0002-9680-5510"
 license: "MIT"
-# Add a DOI only after a versioned release has been archived and the DOI is verified.
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23834809"
+    description: "Zenodo archive of version 1.0.1"
+  - type: doi
+    value: "10.5281/zenodo.23834808"
+    description: "Concept DOI for all versions"
