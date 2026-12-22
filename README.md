@@ -2,7 +2,11 @@
 
 X-DRL is a Python research-software framework for investigating sensor-placement strategies in water distribution networks using deep reinforcement learning (DQN) and genetic algorithms (GA). It brings together network loading, graph-based coverage calculations, optimisation, benchmark execution, and supporting analysis utilities, with an emphasis on transparent experimental protocols and reproducibility.
 
-**Repository status:** Version 1.0.1 is a metadata and archive-integrity maintenance release based on version 1.0.0. It corrects release documentation, software citation metadata, the spelling of a copyright holder's name, and the SHA-256 manifest. It does not change the DQN or GA algorithm implementations or add new experimental results. The validation evidence and limitations described below remain applicable. The full historical benchmark and independent full-scale reproduction have not been completed.
+**Repository status:** Version 1.0.1 (Git tag `v1.0.1`, commit `f09c0435535c09a21644d1dc5504bc5a897eb214`; archived at [https://doi.org/10.5281/zenodo.23834809](https://doi.org/10.5281/zenodo.23834809)) is the version described in the X-DRL software paper submitted to *Water Science and Technology*. It is a metadata and archive-integrity maintenance release based on version 1.0.0. It corrects release documentation, software citation metadata, the spelling of a copyright holder's name, and the SHA-256 manifest. It does not change the DQN or GA algorithm implementations. The validation evidence and limitations described below remain applicable.
+
+**Experiments reported in the revised paper:** the full-scale reruns (30 runs of the historical DQN engine and 60 version 1.0.1 DQN and GA runs), the exact reference analysis (integer-programming optimum, greedy, degree and random baselines) and the scripts that score all runs on a common coverage metric are provided in Supplementary Material S4 of the paper, not in this repository. These reruns did not reproduce every historical result: see the paper for details.
+
+**Checksums:** `SHA256SUMS.txt` lists the files of tag `v1.0.1`. `README.md` and `CITATION.cff` on the `main` branch were updated after the release to add the DOI, so run the checksum check on the tag (`git checkout v1.0.1`) or on the Zenodo archive, not on `main`.
 
 ## Scope and contents
 
@@ -156,4 +160,4 @@ The original X-DRL software code and documentation in this repository are releas
 
 ## Authors and citation
 
-See [AUTHORS.md](AUTHORS.md) for author affiliations, ORCID identifiers, and approved CRediT contributions. Cite the software using [CITATION.cff](CITATION.cff). An archival DOI will be added after a versioned release is deposited in a repository such as Zenodo.
+See [AUTHORS.md](AUTHORS.md) for author affiliations, ORCID identifiers, and approved CRediT contributions. Cite the software using [CITATION.cff](CITATION.cff). The version 1.0.1 release is archived on Zenodo at [https://doi.org/10.5281/zenodo.23834809](https://doi.org/10.5281/zenodo.23834809). The concept DOI [https://doi.org/10.5281/zenodo.23834808](https://doi.org/10.5281/zenodo.23834808) always resolves to the latest version.
